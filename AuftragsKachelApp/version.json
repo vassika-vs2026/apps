@@ -1,0 +1,14 @@
+{
+  "name": "Auftrags Radar",
+  "kennung": "XTL-82559EE0.de.kav9fe.AuftragsKachelApp",
+  "version": "1.13.0",
+  "build": "2",
+  "stand": "20261216104424",
+  "quelle": "1b27157dcfd092eedc6638db2fb43fef6ca90c4cadd2b6a9b53b27fdf9a63380",
+  "erzeugt": "2026-12-16T10:44:28",
+  "ipa": "https://vassika-vs2026.github.io/apps/AuftragsKachelApp/AuftragsKachelApp.ipa",
+  "manifest": "https://vassika-vs2026.github.io/apps/AuftragsKachelApp/manifest.plist",
+  "installieren": "itms-services://?action=download-manifest&url=https%3A%2F%2Fvassika-vs2026.github.io%2Fapps%2FAuftragsKachelApp%2Fmanifest.plist",
+  "geraete": 13,
+  "profilGueltigBis": "2027-12-10"
+}

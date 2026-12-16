@@ -1,0 +1,14 @@
+{
+  "name": "Bopas ZW+",
+  "kennung": "XTL-82559EE0.de.kav9fe.BopasZW",
+  "version": "1.7.1",
+  "build": "3",
+  "stand": "20261216110856",
+  "quelle": "a76773e9182b6c7d7bd1ee3a134880fb45111574155aade70fc6e9aa9becf5e6",
+  "erzeugt": "2026-12-16T11:09:05",
+  "ipa": "https://vassika-vs2026.github.io/apps/BopasZW/BopasZW.ipa",
+  "manifest": "https://vassika-vs2026.github.io/apps/BopasZW/manifest.plist",
+  "installieren": "itms-services://?action=download-manifest&url=https%3A%2F%2Fvassika-vs2026.github.io%2Fapps%2FBopasZW%2Fmanifest.plist",
+  "geraete": 13,
+  "profilGueltigBis": "2027-12-10"
+}

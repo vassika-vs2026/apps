@@ -1,0 +1,14 @@
+{
+  "name": "Urlaubsplanung",
+  "kennung": "XTL-82559EE0.de.vassika.UrlaubsPlanerApp",
+  "version": "1.11.0",
+  "build": "2",
+  "stand": "20261216104413",
+  "quelle": "ecb2ef395fe621a46fb6a973366221f0985b0905829fbbbe01205d695d6b1714",
+  "erzeugt": "2026-12-16T10:44:18",
+  "ipa": "https://vassika-vs2026.github.io/apps/UrlaubsPlanerApp/UrlaubsPlanerApp.ipa",
+  "manifest": "https://vassika-vs2026.github.io/apps/UrlaubsPlanerApp/manifest.plist",
+  "installieren": "itms-services://?action=download-manifest&url=https%3A%2F%2Fvassika-vs2026.github.io%2Fapps%2FUrlaubsPlanerApp%2Fmanifest.plist",
+  "geraete": 13,
+  "profilGueltigBis": "2027-12-10"
+}
